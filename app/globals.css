@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-peach: #FDF0E9;
+  --color-peach-dark: #F5DDD0;
+  --color-brown: #8B5E3C;
+  --color-brown-dark: #3D2B1F;
+  --color-brown-light: #C17A4A;
+  --color-salmon: #C9967B;
+  --color-cream: #FFF8F4;
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--color-peach);
+  color: var(--color-brown-dark);
+  font-family: var(--font-sans);
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-left {
+  animation: scroll-left 30s linear infinite;
+}
+
+.animate-scroll-left:hover {
+  animation-play-state: paused;
+}

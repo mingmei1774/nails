@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm build:*)",
+      "Bash(pnpm dev:*)",
+      "Bash(curl:*)",
+      "Bash(lsof:*)",
+      "mcp__chrome-devtools__list_console_messages",
+      "Bash(npx vercel --version)",
+      "Bash(git commit:*)",
+      "Bash(vercel --yes:*)",
+      "Bash(vercel:*)",
+      "mcp__chrome-devtools__evaluate_script"
+    ]
+  }
+}

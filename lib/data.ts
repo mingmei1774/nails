@@ -73,7 +73,7 @@ export const services: readonly Service[] = [
   { name: "Nail Repairs", description: "Fix broken or damaged nails", price: "4.99", category: "New Sets" },
 
   // Fill In
-  { name: "Acrylic Filling", description: "Maintenance for acrylic nail extensions", price: "29.99", category: "Fill In" },
+  { name: "Acrylic Filling", description: "Maintenance for acrylic nail extensions", price: "34.99", category: "Fill In" },
   { name: "UV Gel Filling", description: "Touch-up service for UV gel nails", price: "54.99", category: "Fill In" },
   { name: "Tip Top Giel-X filling", description: " Apres Gel-X extensions adds builder gel to the  cuticle regrowth area typically 2-3 weeks after application ", price: "54.99", category: "Fill In" },
   // Waxing
